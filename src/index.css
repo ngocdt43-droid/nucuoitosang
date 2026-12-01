@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Be Vietnam Pro', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-body);
+    background-color: #0c46b8;
+    background-image:
+      radial-gradient(ellipse 75% 70% at 14% 12%, rgba(72, 162, 255, 0.52) 0%, rgba(34, 114, 238, 0.24) 48%, rgba(20, 80, 196, 0) 78%),
+      radial-gradient(ellipse 85% 80% at 88% 90%, rgba(6, 32, 104, 0.94) 0%, rgba(11, 52, 146, 0.68) 46%, rgba(16, 72, 184, 0) 80%),
+      radial-gradient(ellipse 60% 55% at 82% 16%, rgba(44, 134, 248, 0.42) 0%, rgba(24, 96, 220, 0.16) 52%, transparent 80%),
+      linear-gradient(135deg, rgba(24, 96, 224, 0.78) 0%, rgba(15, 68, 182, 0.74) 48%, rgba(8, 40, 122, 0.92) 100%);
+    background-attachment: fixed;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Rich translucent deep-blue glass gradient overlay */
+.bg-smile-glass-overlay {
+  background:
+    radial-gradient(ellipse 80% 75% at 15% 15%, rgba(64, 156, 255, 0.34) 0%, rgba(28, 102, 226, 0.14) 50%, transparent 78%),
+    radial-gradient(ellipse 85% 80% at 88% 90%, rgba(6, 34, 108, 0.82) 0%, rgba(12, 54, 148, 0.52) 48%, transparent 80%),
+    linear-gradient(135deg, rgba(22, 92, 218, 0.48) 0%, rgba(15, 68, 178, 0.44) 52%, rgba(8, 42, 124, 0.7) 100%);
+}
+
+/* Custom translucent blue glass surfaces */
+.surface-navy-glass {
+  background: linear-gradient(
+    135deg,
+    rgba(20, 86, 206, 0.44) 0%,
+    rgba(10, 52, 144, 0.56) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.surface-navy-deep {
+  background: linear-gradient(
+    145deg,
+    rgba(16, 70, 176, 0.62) 0%,
+    rgba(8, 40, 118, 0.78) 100%
+  );
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.96);
+    opacity: 0.7;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-pulse-ring {
+    animation: none;
+  }
+}

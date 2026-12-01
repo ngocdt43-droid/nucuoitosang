@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix SMILE BATTLE – Nụ cười tỏa sáng",
+  "description": "Trò chơi đấu nụ cười qua camera dành cho hai người chơi theo hàng chờ, đo độ tươi nụ cười theo thời gian thực với hiệu ứng pháo hoa LOVE POWER và vương miện thân thiện.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}

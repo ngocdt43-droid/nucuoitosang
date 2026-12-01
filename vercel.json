@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm install --no-audit --no-fund",
+  "buildCommand": "if [ ! -x node_modules/.bin/vite ]; then npm install --no-audit --no-fund; fi && npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/((?!assets/|mediapipe/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
